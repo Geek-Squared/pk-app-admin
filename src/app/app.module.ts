@@ -16,6 +16,7 @@ import { environment } from 'src/environments/environment';
 import { PortalContainerComponent } from './components/portal-container/portal-container.component';
 import { SidenavComponent } from './components/sidenav/sidenav.component';
 import { HeaderComponent } from './components/header/header.component';
+import { EnvironmentBadgeComponent } from './components/environment-badge/environment-badge.component';
 import { FeatureInterventionsModule } from './features/feature-interventions/feature-interventions.module';
 import { FeatureReferralsModule } from './features/feature-referrals/feature-referrals.module';
 
@@ -28,6 +29,7 @@ import { RouterModule } from '@angular/router';
     PortalContainerComponent,
     SidenavComponent,
     HeaderComponent,
+    EnvironmentBadgeComponent,
   ],
   imports: [
     BrowserModule,
