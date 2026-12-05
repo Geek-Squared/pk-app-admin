@@ -1,5 +1,8 @@
 {
   "projects": {
-    "default": "positive-konnections-42d8a"
+    "default": "positive-konnections-42d8a",
+    "prod": "positive-konnections-42d8a",
+    "qa": "positive-konnections-qa",
+    "test": "positive-konnections-test"
   }
 }
